@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pelanggan</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="container-fluid">
+    <h1>Daftar Pelanggan</h1>
+
+    <!-- Card Daftar Pelanggan -->
+    <div class="card">
+        <div class="card-header">Pelanggan Terdaftar</div>
+        <div class="card-body">
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>No</th>
+                        <th>Nama</th>
+                        <th>Email</th>
+                        <th>No Handphone</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Putri Simamora</td>
+                        <td>putri@email.com</td>
+                        <td>081234567890</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Jonadi</td>
+                        <td>jonadi@email.com</td>
+                        <td>081298765432</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- Grafik Pelanggan -->
+    <div class="card">
+        <div class="card-header">Grafik Pelanggan 7 Hari</div>
+        <div class="card-body">
+            <canvas id="chartPelanggan" style="height:260px;"></canvas>
+        </div>
+    </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

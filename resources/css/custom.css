@@ -1,0 +1,26 @@
+/* Custom CSS BarberEase */
+
+.sidebar-brand-text {
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.card {
+    border-radius: 14px;
+}
+
+.card-header {
+    background-color: #f8f9fc;
+}
+
+.h3 {
+    font-weight: 700;
+}
+
+.topbar {
+    background-color: #ffffff;
+}
+
+.footer {
+    font-size: 14px;
+}

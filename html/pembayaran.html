@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pembayaran</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="container-fluid">
+    <h1>Pembayaran</h1>
+
+    <!-- Card Daftar Pembayaran -->
+    <div class="card">
+        <div class="card-header">Daftar Pembayaran</div>
+        <div class="card-body">
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Nama Pembayar</th>
+                        <th>Jumlah</th>
+                        <th>Metode</th>
+                        <th>Status</th>
+                        <th>Tanggal</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Putri Simamora</td>
+                        <td>Rp 1.000.000</td>
+                        <td>Transfer</td>
+                        <td><span class="badge badge-success">PAID</span></td>
+                        <td>26/12/2025</td>
+                    </tr>
+                    <tr>
+                        <td>Jonadi</td>
+                        <td>Rp 500.000</td>
+                        <td>Cash</td>
+                        <td><span class="badge badge-warning">UNPAID</span></td>
+                        <td>25/12/2025</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- Grafik Pembayaran -->
+    <div class="card">
+        <div class="card-header">Grafik Pembayaran 7 Hari</div>
+        <div class="card-body">
+            <canvas id="chartPembayaran" style="height:260px;"></canvas>
+        </div>
+    </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
